@@ -2,7 +2,7 @@
 
 ## Aktueller Stand (ab 03.12.2026)
 - Einzige führende Liste ist die Excel "CRM Süd_Nachverfolgung und ToDos.xlsx" der Geschäftsleitung. Alles andere ist vorerst auf Eis.
-- Das Original liegt auf dem Firmen-SharePoint: Website "Vertrieb", Dokumente › Team Süd › "CRM Süd_Nachverfolgung und ToDos.xlsx". Lesen über den Microsoft-365-Connector funktioniert (getestet 03.12.2026). Schreibrechte auf die Datei sind nicht getestet. Chris arbeitet derzeit mit einer Kopie in Google Drive und überträgt abends von Hand.
+- Das Original liegt auf dem Firmen-SharePoint: Website "Vertrieb", Dokumente › Team Süd › "CRM Süd_Nachverfolgung und ToDos.xlsx". Lesen über den Microsoft-365-Connector funktioniert (getestet 03.12.2026). Chris hat Schreibrechte auf das Original (bestätigt 03.12.2026). Chris arbeitet derzeit mit einer Kopie in Google Drive und überträgt abends von Hand.
 - Über den Connector sind auch die Listen der anderen Teams (Ost, Mitte, West usw.) sichtbar. Nur die Süd-Liste verwenden.
 - Das Artefakt "Vertriebscockpit Bayern" liest die neueste .xlsx im Drive-Ordner "CRM Süd_Nachverfolgung und ToDos" (über die Ordner-ID, nicht den Namen). Daher:
   - Die Excel bleibt in diesem Ordner. Keine zweite .xlsx in diesen Ordner legen.
