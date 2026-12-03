@@ -1,6 +1,15 @@
 # Hinweise für Claude (Projektnotizen von Chris)
 
-- Hauptsystem ist dieses Repo (Supabase, offline-fähig). Das Artefakt "Claytec Außendienst-CRM" ist ein Prototyp.
+## Aktueller Stand (ab 03.12.2026)
+- Einzige führende Liste ist die Excel "CRM Süd_Nachverfolgung und ToDos.xlsx" der Geschäftsleitung. Alles andere ist vorerst auf Eis.
+- Das Original liegt auf dem Firmen-SharePoint. Ob Chris dort Lese- und Schreibzugriff hat, ist noch offen. Bis dahin arbeitet er mit einer Kopie in Google Drive und überträgt abends von Hand.
+- Das Artefakt "Vertriebscockpit Bayern" liest die neueste .xlsx im Drive-Ordner "CRM Süd_Nachverfolgung und ToDos" (über die Ordner-ID, nicht den Namen). Daher:
+  - Die Excel bleibt in diesem Ordner. Keine zweite .xlsx in diesen Ordner legen.
+  - Die Ordner "Tourbuch – Testsammlung", "Tourbuch – vCards" und "Tourbuch – Datensicherung" nicht löschen (Sicherungen des Cockpits).
+- Dieses Repo (Supabase-CRM) und das Artefakt "Claytec Außendienst-CRM" ruhen. Sie werden eventuell später kombiniert. Nichts daran weiterbauen ohne neuen Auftrag.
+- In die Excel nie ohne Vorschau und ausdrückliche Bestätigung von Chris schreiben. Nur Eingabezellen, nie Formeln oder Zellen der Leitung.
+
+## Allgemein
 - Microsoft 365 läuft über das Firmenkonto. Die IT-Freigabe liegt für alles vor. Nicht erneut danach fragen.
 - Mails und Kalender sollen gelesen werden, der Kalender auch beschrieben. Nutzer: nur Chris.
 - Mails nie automatisch ins CRM schreiben: erst als Vorschlagsliste, Chris bestätigt.
